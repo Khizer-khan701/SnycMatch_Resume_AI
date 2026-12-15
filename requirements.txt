@@ -1,0 +1,10 @@
+pydantic
+python-dotenv
+pypdf
+langchain-core
+langchain-text-splitters
+langchain-chroma
+langchain-google-genai
+psycopg[binary]
+httpx
+boto3
