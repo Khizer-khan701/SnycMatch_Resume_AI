@@ -8,3 +8,5 @@ langchain-google-genai
 psycopg[binary]
 httpx
 boto3
+chromadb 
+google-genai

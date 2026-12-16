@@ -27,6 +27,5 @@ class LocalFolderConnector(BaseResumeSource):
                     metadata={"file_name":file.name, "size_bytes":file.stat().st_size,"source":self.source_name}
                 )
                 records.append(record)
-        print(records)
         return records
         
